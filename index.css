@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  padding: 0 1rem;
+}
+
+h1 {
+  text-align: center;
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+}
+
+p {
+  display: flex;
+}
+
+.parties {
+  align-content: flex-end;
+}
